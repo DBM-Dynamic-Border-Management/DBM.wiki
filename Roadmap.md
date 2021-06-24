@@ -1,3 +1,12 @@
-DBM is the new way of organizing all of your project as a team. Using chat solution as Mattermost, find back every information, data, links, file you need in less than two clicks. A well made information organisation is a well made management.
+In 2020, working remotely changed a lot of things.
 
-DBM propose a window on the right border of your communication app (atm only on Mattermost) that allows you to insert and organize your most important links in a same place. Whether its your figma project or your next big excel online, give you the shortcut you need. It prevents you from losing time searching for every ressource and it adapts within every other project you create.
+As for now, Discord, Slack, Microsoft Teams, Mattermost are, for some company, the only tools that allow them continue their activities remotely. The thing is, even after numerous updates, these services lack some features that would be very helpful in project management processes.
+
+And this is how the idea of DBM came to our minds.
+
+Because of the enormous number of services used in different companies, the informations oftenly get lost and it's as oftenly hard to find it back. Imagine that your designer sent you the new mockup for your brand new app, but did he sent it to you by mail ? by MP on discord ? or did he just drop off a link to figma in a channel 3 days ago ? That would be a shame losing time to get it.
+
+Our idea was create a window which allows you to put your important/favorite links,files, messages in a place you'll always remember. Alongside with other features helping in collaboratives work.
+
+## What we did so far
+
