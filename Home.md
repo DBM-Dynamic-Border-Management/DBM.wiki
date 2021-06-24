@@ -7,7 +7,7 @@ DBM propose a window on the right border of your communication app (atm only on 
 This wiki is primarily aimed at developpers building or making contributions to DBM.
 
 If you are new to DBM, then you will find more general information on our website at plugin-DBM.com.
-If you want to know what we're likely to do in the future, our **roadmap** may be of interest.
+If you want to know what we're likely to do in the future, our [Roadmap](https://github.com/DBM-Dynamic-Border-Management/DBM/wiki/Roadmap) may be of interest.
 
 
 ## Useful links
