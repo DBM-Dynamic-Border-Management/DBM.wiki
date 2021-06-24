@@ -14,7 +14,7 @@ If you want to know what we're likely to do in the future, our [Roadmap](https:/
 
 • [Our Roadmap](https://github.com/DBM-Dynamic-Border-Management/DBM/wiki/Roadmap)
 
-**• How to contribute to DBM**
+•[How to Contribute to DBM](https://github.com/DBM-Dynamic-Border-Management/DBM/wiki/How-to-Contribute-to-DBM)
 
 **• Our way of thinking**
 
