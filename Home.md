@@ -8,3 +8,14 @@ This wiki is primarily aimed at developpers building or making contributions to 
 
 If you are new to DBM, then you will find more general information on our website at plugin-DBM.com.
 If you want to know what we're likely to do in the future, our **roadmap** may be of interest.
+
+
+## Useful links
+
+**• Our Roadmap**
+
+**• How to contribute to DBM**
+
+**• Our way of thinking**
+
+**• Other technical stuff**
