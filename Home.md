@@ -12,7 +12,7 @@ If you want to know what we're likely to do in the future, our [Roadmap](https:/
 
 ## Useful links
 
-**• Our Roadmap**
+• [Our Roadmap](https://github.com/DBM-Dynamic-Border-Management/DBM/wiki/Roadmap)
 
 **• How to contribute to DBM**
 
