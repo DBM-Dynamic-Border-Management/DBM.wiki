@@ -10,15 +10,15 @@ Our idea was create a window which allows you to put your important/favorite lin
 
 ## What we did so far
 
-• We created the API in a easy and updatable way
-• Changes on the interface of mattermost with the objectif of integrating a custom side-bar.
-• Making the new interface work with the API.
+- We created the API in a easy and updatable way
+- Changes on the interface of mattermost with the objectif of integrating a custom side-bar.
+- Making the new interface work with the API.
 
 ## Our Next Step
 
-• Being able to add files in the cloud which is self hosted via Mattermost and organize in our sidebar solution.
+- Being able to add files in the cloud which is self hosted via Mattermost and organize in our sidebar solution.
 
 ## Our futur
 
-• Add a feature that allows the automatic creation of all the collaborative tools and then put all the links automatically in the sidebar.
-• Use Mattermost for Team Meeting and create a collaborative notepad that will be used during the meeting and then generate the file in a drive automatically at the end of the meeting.
+- Add a feature that allows the automatic creation of all the collaborative tools and then put all the links automatically in the sidebar.
+- Use Mattermost for Team Meeting and create a collaborative notepad that will be used during the meeting and then generate the file in a drive automatically at the end of the meeting.
