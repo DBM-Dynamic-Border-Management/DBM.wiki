@@ -22,3 +22,4 @@ Our idea was create a window which allows you to put your important/favorite lin
 
 - Add a feature that allows the automatic creation of all the collaborative tools and then put all the links automatically in the sidebar.
 - Use Mattermost for Team Meeting and create a collaborative notepad that will be used during the meeting and then generate the file in a drive automatically at the end of the meeting.
+- get notification when the report gets automatically published
